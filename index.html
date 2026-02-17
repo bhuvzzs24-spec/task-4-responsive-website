@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Responsive Website Task 4</title>
+
+    <!-- IMPORTANT for Mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #555;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        nav ul li {
+            padding: 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            display: flex;
+            gap: 20px;
+            padding: 20px 0;
+        }
+
+        .card {
+            flex: 1;
+            background: #f4f4f4;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: auto;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* ========================= */
+        /* MOBILE MEDIA QUERY */
+        /* ========================= */
+
+        @media (max-width: 768px) {
+
+            nav ul {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .container {
+                flex-direction: column;
+                width: 95%;
+            }
+
+            header {
+                font-size: 18px;
+            }
+
+            .card {
+                margin-bottom: 15px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>My Responsive Website</h1>
+    <p>Task 4 - Web Development Internship</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="container">
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300" alt="Image">
+        <h2>Card 1</h2>
+        <p>This is some sample content for the first card.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300" alt="Image">
+        <h2>Card 2</h2>
+        <p>This is some sample content for the second card.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300" alt="Image">
+        <h2>Card 3</h2>
+        <p>This is some sample content for the third card.</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Responsive Website | Task 4 Submission</p>
+</footer>
+
+</body>
+</html>
